@@ -1,0 +1,18 @@
+{
+  "agentId": "28590",
+  "owner": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+  "validator": "0xa0B98C09035DE475815EA3c44065616e8B26b639",
+  "metadataURI": "http://127.0.0.1:8890/agent-metadata.json",
+  "identityRegistry": "0x8004A818BFB912233c491871b3d84c89A494BD9e",
+  "reputationRegistry": "0x8004B663056A597Dffe9eCcC1965A193B7388713",
+  "validationRegistry": "0x8004Cb1BF31DAf7788923b405b754f57acEB4272",
+  "registerTxHash": "0x33f53d533a69f3f245811160d66761b6def8232ccbb1702ade1e64c380a4fbf5",
+  "validationRequestHash": "0xd5a55655f43e832a09f3da29c203175a406b3e80c2d64c38125285f152887315",
+  "validationStatus": {
+    "validatorAddress": "0xa0B98C09035DE475815EA3c44065616e8B26b639",
+    "agentId": "28590",
+    "response": 100,
+    "tag": "builder_passport_verified",
+    "lastUpdate": "1780143513"
+  }
+}

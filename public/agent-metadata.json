@@ -1,0 +1,20 @@
+{
+  "name": "ArcBuilderPassportAgent",
+  "description": "AI-assisted builder and payment architecture agent operating on Arc Testnet.",
+  "image": "",
+  "agent_type": "builder_architect",
+  "capabilities": [
+    "arc_payment_architecture",
+    "circle_api_heartbeat",
+    "onchain_activity_proof",
+    "builder_milestone_logging",
+    "agentic_economy_research"
+  ],
+  "version": "1.0.0",
+  "ecosystem": "Arc Network / Circle",
+  "links": {
+    "wallet": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+    "activity_contract": "0x1046D2068d2630F7564fe4b4F98C843244A40eE9",
+    "dashboard": "http://127.0.0.1:8890/"
+  }
+}

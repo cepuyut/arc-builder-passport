@@ -1,0 +1,26 @@
+{
+  "name": "arc-activity-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test scripts/activity-utils.test.js scripts/agent-utils.test.js scripts/job-utils.test.js scripts/portfolio-utils.test.js",
+    "once": "node bot.js --once",
+    "start": "node bot.js",
+    "setup": "node setup-wallet.js",
+    "label": "node scripts/set-label.js",
+    "dashboard": "node scripts/generate-dashboard.js",
+    "agent": "node scripts/register-agent.js",
+    "erc8183": "node scripts/run-erc8183-job.js",
+    "portfolio": "node scripts/generate-portfolio.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^10.6.0",
+    "ethers": "^6.16.0",
+    "solc": "^0.8.35"
+  }
+}

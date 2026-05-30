@@ -1,0 +1,34 @@
+{
+  "contract": "0x0747EEf0706327138c69792bF28Cd525089e4583",
+  "jobId": "69884",
+  "statusName": "Completed",
+  "budgetUsdc": "1.0",
+  "deliverableHash": "0x30c1b9d2fe004e0ea1f5257acd9dfd1b971dbf4a53fd07350eb5f57b91f58a3a",
+  "reasonHash": "0x448f28e01aeef90986bd796c8219ab00f6651bff3f467dc4905d8df135064b32",
+  "txs": {
+    "erc8183_provider_funded_for_gas": "0x5013d0bd18b424961dc3a352fdc640db09df6de22266e4495bca7c690751db5d",
+    "erc8183_job_created": "0x071df8f8542ef2df69dc0e87caec0fbc5d9c01b5e29482a918f870ae5208d38a",
+    "erc8183_budget_set": "0x5e68eae60f3a17bb8cd702ecf41d4fb6c71cf1540f15de3bd9ffa2bb19d1c377",
+    "erc8183_usdc_approved": "0x2e59b57e88fbca25724479ebeb94d25363527210a095cec9d75179a1452058af",
+    "erc8183_job_funded": "0x7c6fbc0ede48c017d139a6967dc8de1e8016f57c78cf2b649d4ad6361a14478e",
+    "erc8183_deliverable_submitted": "0x24d35806cd6de13345832a58e51d95f0c78893020b12301c4443857a2b8e4cd3",
+    "erc8183_job_completed": "0xd4861fae12700cc579d0ff43fde49ca6bb03978318da4daff51ad63abf4bb346"
+  },
+  "client": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+  "provider": "0x1Fb406e3c5D72D87AB2cdc21675D48077f078b81",
+  "evaluator": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+  "description": "ERC-8183 Arc Testnet job for ArcBuilderPassportAgent #28590: Build and verify Arc Builder Passport dashboard + ERC-8004 identity proof",
+  "job": {
+    "id": "69884",
+    "client": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+    "provider": "0x1Fb406e3c5D72D87AB2cdc21675D48077f078b81",
+    "evaluator": "0x3847186F8ff9c6938CeD35ff8693e67675857303",
+    "description": "ERC-8183 Arc Testnet job for ArcBuilderPassportAgent #28590: Build and verify Arc Builder Passport dashboard + ERC-8004 identity proof",
+    "budgetRaw": "1000000",
+    "expiredAt": "1780748826",
+    "status": 3,
+    "statusName": "Completed",
+    "hook": "0x0000000000000000000000000000000000000000"
+  },
+  "deliverableSource": "arc_erc8183_job_agent_28590_dashboard_http://127.0.0.1:8890/agent-metadata.json_activity_0x1046D2068d2630F7564fe4b4F98C843244A40eE9"
+}

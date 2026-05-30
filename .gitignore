@@ -1,0 +1,20 @@
+# secrets
+.env
+*.pem
+*.key
+
+# dependencies
+node_modules/
+
+# runtime logs/state
+*.log
+/root/
+.DS_Store
+npm-debug.log*
+
+# local generated mutable state (public summaries are kept explicitly below)
+data/activity.log
+data/state.json
+
+# process/runtime
+.pm2/
