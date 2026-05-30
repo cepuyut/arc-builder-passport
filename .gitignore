@@ -18,3 +18,7 @@ data/state.json
 
 # process/runtime
 .pm2/
+
+# legacy root-level setup helpers kept local; scripts/ has public entrypoints
+/setup-self-wallet.js
+/setup-wallet.js
